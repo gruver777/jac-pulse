@@ -1,0 +1,8 @@
+<svg width="500" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Temporary WHITE placeholder logo - Replace with your actual JAC logo -->
+  <rect width="500" height="500" fill="transparent"/>
+  <text x="250" y="280" font-family="Arial, sans-serif" font-size="180" font-weight="bold" fill="white" text-anchor="middle">JAC</text>
+  <text x="250" y="380" font-family="Arial, sans-serif" font-size="40" fill="rgba(255,255,255,0.7)" text-anchor="middle">Temporary Placeholder</text>
+</svg>
+
+

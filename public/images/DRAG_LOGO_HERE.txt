@@ -1,0 +1,45 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║         👇 DRAG YOUR WHITE JAC LOGO HERE 👇                  ║
+║                                                              ║
+║  You should see this folder open in Finder.                  ║
+║  Simply DRAG the white JAC logo image from your chat        ║
+║  or Downloads folder INTO THIS FOLDER!                       ║
+║                                                              ║
+║  THEN rename it to: jac-logo.png                            ║
+║                                                              ║
+║  ✅ That's it!                                              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+STEP-BY-STEP:
+
+1. Find the white JAC logo image in the chat (scroll up)
+
+2. Right-click → "Save Image As..."
+   OR
+   Download it to your Downloads folder first
+
+3. DRAG the downloaded image into THIS folder
+   (the one you're looking at now)
+
+4. RENAME the file to: jac-logo.png
+   (Important: must be exactly this name)
+
+5. Go to http://localhost:3000 and refresh!
+
+Your logo will appear in:
+• Navigation bar (top left)
+• Hero section (center, large)  
+• Footer (bottom)
+• Browser tab (favicon)
+
+─────────────────────────────────────────────────────────────
+
+CURRENT STATUS:
+❌ jac-logo.png NOT FOUND (needs to be saved here)
+✅ Website code is ready and waiting!
+
+
+
