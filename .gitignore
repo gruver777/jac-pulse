@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 
+# Large video files
+public/images/PRE-PROFESSIONAL Promo Videos/*.mp4
+public/images/PRE-PROFESSIONAL Promo Videos/*.mp4.mp4
